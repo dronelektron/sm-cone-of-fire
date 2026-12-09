@@ -1,0 +1,16 @@
+# Cone of fire
+
+Allows you to change the cone of fire
+
+### Supported Games
+
+* Day of Defeat: Source
+
+### Requirements
+
+* [SourceMod](https://www.sourcemod.net) 1.12 or later
+
+### Installation
+
+* Download latest [release](https://github.com/dronelektron/sm-cone-of-fire/releases)
+* Extract `plugins` folder to `addons/sourcemod` folder of your server
