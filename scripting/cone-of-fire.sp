@@ -1,5 +1,9 @@
 #include <sourcemod>
+#include <dhooks>
 
+#include "cone-of-fire/detour"
+
+#include "modules/detour.sp"
 #include "modules/weapon.sp"
 
 public Plugin myinfo = {
@@ -11,5 +15,12 @@ public Plugin myinfo = {
 };
 
 public void OnPluginStart() {
+    Detour_Create();
     Weapon_Create();
+}
+
+public void OnEntityCreated(const int entity, char[] classname) {
+    if (Weapon_IsGun(classname)) {
+        Detour_WeaponAccuracy_Enable(entity);
+    }
 }

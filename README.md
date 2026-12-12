@@ -13,4 +13,4 @@ Allows you to change the cone of fire
 ### Installation
 
 * Download latest [release](https://github.com/dronelektron/sm-cone-of-fire/releases)
-* Extract `plugins` folder to `addons/sourcemod` folder of your server
+* Extract `gamedata` and `plugins` folders to `addons/sourcemod` folder of your server
