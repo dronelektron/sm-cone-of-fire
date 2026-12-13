@@ -20,6 +20,12 @@ Allows you to change the cone of fire
 * `sm_cof_accuracy` - Weapon accuracy [default: "-1"]
 * `sm_cof_max_player_speed` - Max player speed [default: "45"]
 
+### Weapon Accuracy
+
+* `-1` - use value from game
+* ` 0` - min value (best)
+* ` 1` - max value (worst)
+
 ### Weapon List
 
 * `weapon_garand`
