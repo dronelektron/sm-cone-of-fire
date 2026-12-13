@@ -29,9 +29,12 @@ void Detour_WeaponAccuracy_Enable(int entity) {
 
 static MRESReturn OnWeaponAccuracy(int entity, DHookReturn result, DHookParam params) {
     float playerSpeed = params.Get(1);
-    float accuracy = result.Value;
 
-    PrintToServer("[OnWeaponAccuracy] entity %d, player speed %f, accuracy %f", entity, playerSpeed, accuracy);
+    if (playerSpeed > Variable_MaxPlayerSpeed()) {
+        return MRES_Ignored;
+    }
 
-    return MRES_Ignored;
+    result.Value = Variable_Accuracy();
+
+    return MRES_Supercede;
 }

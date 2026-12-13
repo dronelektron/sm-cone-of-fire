@@ -4,6 +4,7 @@
 #include "cone-of-fire/detour"
 
 #include "modules/detour.sp"
+#include "modules/variable.sp"
 #include "modules/weapon.sp"
 
 public Plugin myinfo = {
@@ -16,6 +17,7 @@ public Plugin myinfo = {
 
 public void OnPluginStart() {
     Detour_Create();
+    Variable_Create();
     Weapon_Create();
 }
 
