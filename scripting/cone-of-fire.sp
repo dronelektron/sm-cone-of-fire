@@ -12,7 +12,7 @@ public Plugin myinfo = {
     name = "Cone of fire",
     author = "Dron-elektron",
     description = "Allows you to change the cone of fire",
-    version = "0.1.0",
+    version = "0.1.1",
     url = "https://github.com/dronelektron/sm-cone-of-fire"
 };
 
@@ -20,6 +20,7 @@ public void OnPluginStart() {
     Detour_Create();
     Variable_Create();
     Weapon_Create();
+    AutoExecConfig(_, "cone-of-fire");
 }
 
 public void OnEntityCreated(const int entity, char[] classname) {
