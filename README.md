@@ -19,3 +19,20 @@ Allows you to change the cone of fire
 
 * `sm_cof_accuracy` - Weapon accuracy [default: "0"]
 * `sm_cof_max_player_speed` - Max player speed [default: "45"]
+
+### Weapon List
+
+* `weapon_garand`
+* `weapon_thompson`
+* `weapon_bar`
+* `weapon_spring`
+* `weapon_30cal`
+* `weapon_colt`
+* `weapon_m1carbine`
+* `weapon_k98`
+* `weapon_mp40`
+* `weapon_mp44`
+* `weapon_k98_scoped`
+* `weapon_mg42`
+* `weapon_p38`
+* `weapon_c96`
