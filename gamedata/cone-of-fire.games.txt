@@ -1,0 +1,14 @@
+"Games"
+{
+    "dod"
+    {
+        "Offsets"
+        {
+            "CWeaponDODBaseGun::GetWeaponAccuracy"
+            {
+                "windows"   "385"
+                "linux"     "386"
+            }
+        }
+    }
+}
