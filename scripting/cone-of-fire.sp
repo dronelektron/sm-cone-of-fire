@@ -2,6 +2,7 @@
 #include <dhooks>
 
 #include "cone-of-fire/detour"
+#include "cone-of-fire/weapon"
 
 #include "modules/detour.sp"
 #include "modules/variable.sp"

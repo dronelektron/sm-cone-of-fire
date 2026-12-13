@@ -2,7 +2,7 @@ static ConVar g_accuracy;
 static ConVar g_maxPlayerSpeed;
 
 void Variable_Create() {
-    g_accuracy = CreateConVar("sm_cof_accuracy", "0", "Weapon accuracy");
+    g_accuracy = CreateConVar("sm_cof_accuracy", "-1", "Weapon accuracy");
     g_maxPlayerSpeed = CreateConVar("sm_cof_max_player_speed", "45", "Max player speed");
 }
 

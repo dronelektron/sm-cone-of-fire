@@ -28,13 +28,19 @@ void Detour_WeaponAccuracy_Enable(int entity) {
 }
 
 static MRESReturn OnWeaponAccuracy(int entity, DHookReturn result, DHookParam params) {
+    float accuracy = Variable_Accuracy();
+
+    if (FloatCompare(accuracy, ACCURACY_DEFAULT) == 0) {
+        return MRES_Ignored;
+    }
+
     float playerSpeed = params.Get(1);
 
     if (playerSpeed > Variable_MaxPlayerSpeed()) {
         return MRES_Ignored;
     }
 
-    result.Value = Variable_Accuracy();
+    result.Value = accuracy;
 
     return MRES_Supercede;
 }
