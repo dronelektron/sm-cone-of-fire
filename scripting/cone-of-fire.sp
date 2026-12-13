@@ -20,6 +20,7 @@ public void OnPluginStart() {
     Detour_Create();
     Variable_Create();
     Weapon_Create();
+    AutoExecConfig(_, "cone-of-fire");
 }
 
 public void OnEntityCreated(const int entity, char[] classname) {
