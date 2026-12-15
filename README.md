@@ -17,8 +17,8 @@ Allows you to change the cone of fire
 
 ### Console Variables
 
-* `sm_cof_accuracy` - Weapon accuracy [default: "-1"]
 * `sm_cof_max_player_speed` - Max player speed [default: "45"]
+* `sm_cof_accuracy_global` - Global weapon accuracy [default: "-1"]
 
 ### Weapon Accuracy
 

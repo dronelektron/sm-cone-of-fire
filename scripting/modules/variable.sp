@@ -1,18 +1,18 @@
-static ConVar g_accuracy;
 static ConVar g_maxPlayerSpeed;
+static ConVar g_globalAccuracy;
 
 void Variable_Create() {
-    g_accuracy = CreateConVar("sm_cof_accuracy", "-1", "Weapon accuracy");
-    g_accuracy.AddChangeHook(OnAccuracy);
     g_maxPlayerSpeed = CreateConVar("sm_cof_max_player_speed", "45", "Max player speed");
-}
-
-float Variable_Accuracy() {
-    return g_accuracy.FloatValue;
+    g_globalAccuracy = CreateConVar("sm_cof_accuracy_global", "-1", "Global weapon accuracy");
+    g_globalAccuracy.AddChangeHook(OnAccuracy);
 }
 
 float Variable_MaxPlayerSpeed() {
     return g_maxPlayerSpeed.FloatValue;
+}
+
+float Variable_GlobalAccuracy() {
+    return g_globalAccuracy.FloatValue;
 }
 
 static void OnAccuracy(ConVar variable, const char[] oldValue, const char[] newValue) {
