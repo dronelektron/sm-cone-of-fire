@@ -23,7 +23,7 @@ public void OnPluginStart() {
     AutoExecConfig(_, "cone-of-fire");
 }
 
-public void OnEntityCreated(const int entity, char[] classname) {
+public void OnEntityCreated(int entity, char[] classname) {
     if (Weapon_IsGun(classname)) {
         Detour_WeaponAccuracy_Enable(entity);
     }
