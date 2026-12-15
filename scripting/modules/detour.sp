@@ -34,7 +34,11 @@ static MRESReturn OnWeaponAccuracy(int entity, DHookReturn result, DHookParam pa
         return MRES_Ignored;
     }
 
-    float accuracy = Variable_GlobalAccuracy();
+    float accuracy = GetCustomAccuracy(entity);
+
+    if (FloatCompare(accuracy, ACCURACY_DEFAULT) == 0) {
+        accuracy = Variable_GlobalAccuracy();
+    }
 
     if (FloatCompare(accuracy, ACCURACY_DEFAULT) == 0) {
         return MRES_Ignored;
@@ -43,4 +47,14 @@ static MRESReturn OnWeaponAccuracy(int entity, DHookReturn result, DHookParam pa
     result.Value = accuracy;
 
     return MRES_Supercede;
+}
+
+static float GetCustomAccuracy(int entity) {
+    char classname[PLATFORM_MAX_PATH];
+
+    GetEntityClassname(entity, classname, sizeof(classname));
+
+    int index = Weapon_GetIndex(classname);
+
+    return Variable_CustomAccuracy(index);
 }
