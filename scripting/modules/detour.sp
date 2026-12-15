@@ -50,11 +50,7 @@ static MRESReturn OnWeaponAccuracy(int entity, DHookReturn result, DHookParam pa
 }
 
 static float GetCustomAccuracy(int entity) {
-    char classname[PLATFORM_MAX_PATH];
-
-    GetEntityClassname(entity, classname, sizeof(classname));
-
-    int index = Weapon_GetIndex(classname);
+    int index = Entity_GetWeaponIndex(entity);
 
     return Variable_CustomAccuracy(index);
 }
