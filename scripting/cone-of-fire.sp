@@ -32,9 +32,10 @@ public void OnEntityCreated(int entity, char[] classname) {
         return;
     }
 
+    Entity_WeaponIndex_Set(entity, index);
     Detour_WeaponAccuracy_Enable(entity);
 }
 
 public void OnEntityDestroyed(int entity) {
-    Entity_ResetWeaponIndex(entity);
+    Entity_WeaponIndex_Set(entity, WeaponIndex_INVALID);
 }
