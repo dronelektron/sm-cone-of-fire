@@ -26,9 +26,13 @@ public void OnPluginStart() {
 }
 
 public void OnEntityCreated(int entity, char[] classname) {
-    if (Weapon_IsGun(classname)) {
-        Detour_WeaponAccuracy_Enable(entity);
+    int index = Weapon_GetIndex(classname);
+
+    if (index == WeaponIndex_INVALID) {
+        return;
     }
+
+    Detour_WeaponAccuracy_Enable(entity);
 }
 
 public void OnEntityDestroyed(int entity) {

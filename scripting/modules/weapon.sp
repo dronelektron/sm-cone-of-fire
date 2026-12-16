@@ -18,10 +18,6 @@ void Weapon_Create() {
     g_weapons.SetValue("weapon_c96", WeaponIndex_c96);
 }
 
-bool Weapon_IsGun(const char[] classname) {
-    return g_weapons.ContainsKey(classname);
-}
-
 int Weapon_GetIndex(const char[] classname) {
     int index = WeaponIndex_INVALID;
 
