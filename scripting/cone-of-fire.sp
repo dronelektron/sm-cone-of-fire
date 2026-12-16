@@ -14,7 +14,7 @@ public Plugin myinfo = {
     name = "Cone of fire",
     author = "Dron-elektron",
     description = "Allows you to change the cone of fire",
-    version = "0.2.0",
+    version = "0.2.1",
     url = "https://github.com/dronelektron/sm-cone-of-fire"
 };
 
@@ -26,11 +26,16 @@ public void OnPluginStart() {
 }
 
 public void OnEntityCreated(int entity, char[] classname) {
-    if (Weapon_IsGun(classname)) {
-        Detour_WeaponAccuracy_Enable(entity);
+    int index = Weapon_GetIndex(classname);
+
+    if (index == WeaponIndex_INVALID) {
+        return;
     }
+
+    Entity_WeaponIndex_Set(entity, index);
+    Detour_WeaponAccuracy_Enable(entity);
 }
 
 public void OnEntityDestroyed(int entity) {
-    Entity_ResetWeaponIndex(entity);
+    Entity_WeaponIndex_Set(entity, WeaponIndex_INVALID);
 }
